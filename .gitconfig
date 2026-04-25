@@ -1,0 +1,37 @@
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = Mosgarade Dev
+	email = igewpsites@gmail.com
+	username = mosgaragedev
+	signingkey =
+	token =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
+[credential]
+        helper = cache
+
+[remote "origin"]
+	url = https://github.com/mosgarage/mosgarage-server.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch]
+	sort = -committerdate
+[tag]
+	sort = version:refname
+[init]
+	defaultBranch = master
+[safe]
+	directory = C:/Users/igewe/mosgarage
+	directory = C:/Users/igewe/mosgarage/.gitconfig
+	directory = C:/Users/igewe/mosgarage/.config
+	directory = /home/dev/localhost/mosgarage
+	directory = /home/ubuntu/localhost
+	directory = C:/Users/offic/homedev/dev/devcontainers/mg-ubuntu-dev
+	directory = C:/Users/offic/homedev/dev/devcontainers/mosgarage-ubuntu
+	directory = C:/Users/offic/homedev/dev/devcontainers/ubuntu-devcontainer
+	directory = C:/Users/igewe/modern-workspace
+	directory = C:/Users/offic/homedev/dev
+	directory = C:/Users/offic/homedev/Mosgarage-Dev-Cloud
+	directory = C:/Users/offic/homedev/win-dev-home
+	directory = D:/WSL2/.mosgarage
